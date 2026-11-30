@@ -1,6 +1,4 @@
-.head{
-    font-size :10px;
-}
-.body{
-    font-size: 5px;
-}
+        body { font-family: Arial, sans-serif; max-width: 500px; margin: 40px auto; }
+        ul { list-style: none; padding: 0; }
+        .done { text-decoration: line-through; opacity: 0.5; }
+        .active { font-weight: bold; } /* highlights the selected filter button */
